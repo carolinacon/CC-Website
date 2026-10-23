@@ -157,6 +157,13 @@ a:active {
   transition: transform 0.2s ease;
 }
 
+.event-btn.house {
+  margin-top: 5rem;
+  object-fit: fill;
+  width: 50rem;
+  height: auto;
+}
+
 .event-btn:hover {
   transform: scale(1.15);
 }
