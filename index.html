@@ -3,21 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
     <link
       rel="stylesheet"
       href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
     />
     <link rel="stylesheet" href="style.css" />
-    <link rel="icon" type="image/x-icon" href="hat-favicon.png" />
+    <link rel="icon" type="image/x-icon" href="imgs/hat-favicon.png" />
     <title>CarolinaCon 2026</title>
   </head>
   <body>
+    <div class="banner"><a href="./pages/cc-history.html" class="banner-link">🏴‍☠️ Celebrating 20 years of CarolinaCon!</a></div>
     <header class="header">
       <nav class="main-nav">
         <ul class="main-nav-list">
@@ -26,18 +24,13 @@
             <a class="main-nav-link" href="/pages/schedule.html">Schedule</a>
           </li>
           <li><a class="main-nav-link" href="/pages/ctf.html">CTF</a></li>
-          <li>
-            <a
-              class="main-nav-link"
+           <li><a class="main-nav-link" href="/pages/merch.html">Merch</a></li>
+          <li><a class="main-nav-link"
               href="https://hcb.hackclub.com/donations/start/carolinacon"
-              target="_blank"
-              >Donate</a
-            >
+              target="_blank">Donate</a>
           </li>
           <li>
-            <a class="main-nav-link btn btn-primary" href="/pages/join-us.html"
-              >Join Us</a
-            >
+            <a class="main-nav-link btn btn-primary" href="/pages/join-us.html">Join Us</a>
           </li>
         </ul>
       </nav>
@@ -45,33 +38,118 @@
     <section class="hero">
       <img
         class="hero-img"
-        src="cc-hero-img.png"
+        src="imgs/cc-hero-img.png"
         alt="Spooky cat peeking out above the words CarolinaCon 2026, Online Oct 23rd to 25th, join us if you dare..."
       />
     </section>
     <section>
       <h2 class="announcements-header">Announcements</h2>
       <ul class="announcements-list">
-        <!-- <li class="announcement">
-          <img
-            src="bullhorn-black-yellow.png"
-            alt="Black and yellow bullhorn icon"
-          />
-          <p class="announcement-title">CFP is now open!</p>
-          <div class="announcement-text">
-            <p class="announcement-info">
-              Call for Papers now open until <>.<br />
-              If you have ...., submit using the form below!
-            </p>
-            <a class="announcement-link" href="/pages/about.html"
-              >CFP Form >></a
-            >
-          </div>
-        </li> -->
         <li class="announcement">
           <img
-            src="bullhorn-black-yellow.png"
-            alt="Black and gray bullhorn icon"
+            src="imgs/bullhorn-black-yellow.png"
+            alt="Black and yellow bullhorn icon"
+          />
+          <p class="announcement-title">Our Merch Shop is closed!</p>
+          <div class="announcement-text">
+            <p class="announcement-info">
+              We'll let you know when orders have shipped 📦
+              <br/>
+              Please allow a couple weeks for the fulfillment process.
+            </p>
+            <a class="announcement-link" href="/pages/merch.html"
+              >Learn more >></a
+            >
+          </div>
+        </li>
+         <li class="announcement grayed">
+          <img
+            src="imgs/bullhorn-black-white.png"
+            alt="Black and white bullhorn icon"
+          />
+          <p class="announcement-title">Our Merch Shop is open!</p>
+          <div class="announcement-text">
+            <p class="announcement-info">
+              Grab some swag 🛍️
+              <br />
+              Our Merch Shop will be open until November 9th.
+            </p>
+            <a class="announcement-link" href="/pages/merch.html"
+              >Learn more >></a
+            >
+          </div>
+        </li>
+        <li class="announcement grayed">
+          <img
+            src="imgs/bullhorn-black-white.png"
+            alt="Black and white bullhorn icon"
+          />
+          <p class="announcement-title">Schedule & Registration Updates!</p>
+          <div class="announcement-text">
+            <p class="announcement-info">
+              Our schedule is posted, and attendee registration is open.
+              <br />
+              Register to join us virtually for talks, workshops, and hangouts!
+            </p>
+            <a class="announcement-link" href="/pages/join-us.html"
+              >Learn more >></a
+            >
+          </div>
+        </li>
+        <li class="announcement grayed">
+          <img
+            src="imgs/bullhorn-black-white.png"
+            alt="Black and white bullhorn icon"
+          />
+          <p class="announcement-title">CFP Update!</p>
+          <div class="announcement-text">
+            <p class="announcement-info">
+              We’ve extended the submission deadline to September 22nd.
+              <br />
+              Thank you to those who have submitted, we’ll be reviewing them soon!
+            </p>
+            <a class="announcement-link" href="/pages/join-us.html"
+              >Learn more >></a
+            >
+          </div>
+        </li>
+        <li class="announcement grayed">
+          <img
+            src="imgs/bullhorn-black-white.png"
+            alt="Black and white bullhorn icon"
+          />
+          <p class="announcement-title">CarolinaCon Trivia is live!</p>
+          <div class="announcement-text">
+            <p class="announcement-info">
+              As part of our 20 year celebration, we're running a pre-con trivia game. 
+              <br />
+              Will you be one of the CarolinaCon aficionados to win a 20-year swag bag? 🤔
+            </p>
+            <a class="announcement-link" href="/pages/cc-history.html"
+              >Learn more >></a
+            >
+          </div>
+        </li>
+         <li class="announcement grayed">
+          <img
+            src="imgs/bullhorn-black-white.png"
+            alt="Black and white bullhorn icon"
+          />
+          <p class="announcement-title">Our CFP is open!</p>
+          <div class="announcement-text">
+            <p class="announcement-info">
+              Call for Papers now open until September 1st.<br />
+              We're looking for hackers, makers, professional techies, hobbyists, or digital misfits with something to share.
+            </p>
+            <a class="announcement-link" href="/pages/join-us.html#become-a-speaker"
+              >Learn More >></a
+            >
+          </div>
+        </li>
+        <li class="announcement grayed">
+          <img
+            src="imgs/bullhorn-black-white.png"
+            alt="Black and white bullhorn icon"
           />
           <p class="announcement-title">The date is set!</p>
           <div class="announcement-text">
@@ -85,45 +163,60 @@
             >
           </div>
         </li>
-        <!-- <li class="announcement grayed">
-          <img src="bullhorn-black-white.png" />
-        -->
       </ul>
     </section>
-    <footer>
+     <footer>
       <ul class="socials-list">
-        <li>
-          <a
-            class="socials-link fas fa-envelope"
-            href="mailto:info@carolinacon.org"
-          ></a>
-        </li>
         <li>
           <a
             class="socials-link fab fa-twitter"
             href="https://x.com/CarolinaCon"
+            target="_blank"
           ></a>
         </li>
         <li>
-          <a class="socials-link fab fa-linkedin" href="/pages/ctf.html"></a>
+          <a 
+            class="socials-link fab fa-linkedin" 
+            href="https://www.linkedin.com/company/carolinacon/"  
+            target="_blank"
+            ></a>
+        </li>
+        <li>
+          <a
+            class="socials-link fab fa-instagram"
+            href="https://www.instagram.com/carolinacon_"
+          ></a>
         </li>
         <li>
           <a
             class="socials-link fab fa-youtube"
             href="https://www.youtube.com/@CarolinaCon"
+            target="_blank"
           ></a>
         </li>
         <li>
           <a
             class="socials-link fab fa-discord"
             href="https://discord.gg/WF8St28HsK"
+            target="_blank"
           ></a>
         </li>
-        <li>
-          <a class="socials-link" href="https://matrix.carolinacon.org/"
+         <li>
+          <a 
+            class="socials-link" 
+            href="https://infosec.exchange/@carolinacon"
+            target="_blank"
+            ><div id="mastodon-logo"></div
+          ></a>
+        </li>
+        <!-- <li>
+          <a 
+            class="socials-link" 
+            href="https://matrix.carolinacon.org/"
+            target="_blank"
             ><div id="matrix-logo"></div
           ></a>
-        </li>
+        </li> -->
       </ul>
       <p class="footer-text">&copy;2026 CarolinaCon</p>
     </footer>
